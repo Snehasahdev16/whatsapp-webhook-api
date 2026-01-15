@@ -15,7 +15,7 @@ A production-style backend service built using Spring Boot that ingests WhatsApp
 
 ## How to Run (Docker)
 
-```bash
+
 docker compose up -d --build
 
 ## The API will be available at:
@@ -57,9 +57,3 @@ IntelliJ IDEA
 Docker Desktop
 ChatGPT (for guidance)
 
-
-```bat
-git add .
-bat
-Copy code
-git commit -m "Initial submission: WhatsApp webhook API"
